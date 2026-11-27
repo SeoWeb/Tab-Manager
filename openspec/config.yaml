@@ -2,12 +2,16 @@ schema: spec-driven
 
 # Project context (optional)
 # This is shown to AI when creating artifacts.
-# Add your tech stack, conventions, style guides, domain knowledge, etc.
-# Example:
-#   context: |
-#     Tech stack: TypeScript, React, Node.js
-#     We use conventional commits
-#     Domain: e-commerce platform
+context: |
+  TabSpace: Chrome MV3 extension organized as projects -> collections -> links
+  (plus tasks, notes, todos, calendar per project). Local-first; optional
+  Cloudflare Worker + D1 sync backend and Next.js web frontend.
+  Stack: TypeScript, Next.js 15 (static export), React 18, Zustand, Tailwind;
+  backend uses zod + Vitest via @cloudflare/vitest-pool-workers.
+  pnpm workspaces: root extension, backend/, frontend/, packages/shared.
+  Gates: pnpm run lint / typecheck / test / test:backend / build.
+  All functional changes go through the OpenSpec spec-driven workflow.
+  Full project context: openspec/project.md
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
